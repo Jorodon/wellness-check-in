@@ -11,7 +11,7 @@
 
 ## Overview
 ---
-Gator Check-In is a simple wellness tracking web application. The app gives users a easy way to log daily wellness data, write journal entries, manage weekly tasks and events, and review recent trends through a local web interface.
+Gator Check-In is a Flask app for daily wellness check-ins, journaling, tasks and events. Users can review recent trends through a local web interface.
 
 ## Core Features
 ---
@@ -81,10 +81,11 @@ Gator Check-In is a simple wellness tracking web application. The app gives user
 - **Frontend input styling:** `src/input.css`
 - **Compiled CSS output:** `checkin_backend/app/static/css/output.css`
 - **Templates:** `checkin_backend/app/templates`
-- **Tests:** `tests`
+- **Tests** · [Endpoint tests](tests/) and [database fixtures](tests/conftest.py)
 
 - [Documentation](https://docs.google.com/document/d/1jaVblzHqszyX0zXkMnWB6tTp2DiJgd34Qbe1RVLRbww/edit?usp=sharing)
 - [Video Overview](https://youtu.be/AlG-E0hBqF4)
+- [Backend testing case study](https://jordontaylor.dev/projects/gator-check-in/)
 
 ## Authors
 ---
